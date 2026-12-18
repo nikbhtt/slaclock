@@ -1,0 +1,25 @@
+{
+  "calendars": {
+    "india": {
+      "timezone": "Asia/Kolkata",
+      "hours": {"mon-fri": "09:00-18:00", "sat": "10:00-14:00"},
+      "holidays": ["2026-12-25", "2027-01-01", "2027-01-26"]
+    },
+    "us-east": {
+      "timezone": "America/New_York",
+      "hours": {"mon-fri": "08:00-17:00"},
+      "holidays": ["2026-12-25", "2027-01-01"]
+    },
+    "24x7": {"always_open": true}
+  },
+  "default_calendar": "india",
+  "teams": {"Enterprise": "us-east"},
+  "priorities": {
+    "P1": {"first_response": "30m", "resolution": "4h", "calendar": "24x7", "aliases": ["urgent", "critical"]},
+    "P2": {"first_response": "1h", "resolution": "8h", "aliases": ["high"]},
+    "P3": {"first_response": "4h", "resolution": "3d", "aliases": ["normal", "medium"]},
+    "P4": {"first_response": "1d", "resolution": "5d", "aliases": ["low"]}
+  },
+  "pause_statuses": ["pending", "on hold", "waiting on customer"],
+  "at_risk_share": 0.8
+}
